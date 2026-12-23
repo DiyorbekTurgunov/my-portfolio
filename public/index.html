@@ -1,0 +1,564 @@
+    <!doctype html>
+    <html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Diyorbek Turg'unov, Full-Stack Developer</title>
+    <meta name="claude:search" content="Portfolio of Diyorbek Turg'unov, a junior full-stack developer in Tashkent. One page with about, skills, projects, education and a GitHub link. Dark navy hero with an API response panel, clean light or dark sections.">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+    :root{--bg:#f4f6fc;--card:#fff;--text:#101833;--muted:#545e7e;--line:#d8deee;--link:#2447d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#131a30;--text:#e9edf9;--muted:#9da8c8;--line:#27314f;--link:#8fa6ff;color-scheme:dark}}
+    :root[data-theme="dark"]{--bg:#0b1020;--card:#131a30;--text:#e9edf9;--muted:#9da8c8;--line:#27314f;--link:#8fa6ff;color-scheme:dark}
+    *{box-sizing:border-box;margin:0}
+    html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+    body{background:var(--bg);color:var(--text);font:16px/1.7 Onest,system-ui,sans-serif}
+    .wrap{max-width:1000px;margin:auto;padding:0 24px}
+    header{background:#101a45;color:#fff;padding:24px 0 80px}
+    nav{display:flex;flex-wrap:wrap;gap:24px;margin-bottom:64px}
+    nav a{color:#fff;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+    .hero>*{min-width:0}
+    h1{font-size:clamp(2.5rem,7vw,4.4rem);line-height:1.08;font-weight:800;letter-spacing:-.03em}
+    header p{color:#c5ceff;margin:18px 0 28px;font-size:1.15rem}
+    .btn{display:inline-block;background:#fff;color:#101a45;font-weight:600;padding:12px 24px;border-radius:8px;text-decoration:none}
+    pre{background:#080d24;border:1px solid #34428a;border-radius:14px;padding:22px;overflow-x:auto;font:14px/1.9 "JetBrains Mono",monospace;color:#e6eaff}
+    pre b{color:#5ee0a0;font-weight:400}pre i{color:#ffcf6b;font-style:normal}
+    section{padding-top:72px}
+    h2{font-size:1.8rem;margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+    .card p,.muted,footer{color:var(--muted)}
+    ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    li{border:1px solid var(--line);border-radius:99px;padding:4px 14px}
+    main a{color:var(--link)}
+    a:focus-visible{outline:3px solid #f5b000;outline-offset:3px}
+    footer{padding-top:72px;padding-bottom:32px}
+    header{padding-bottom:104px;background:#101a45 linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/44px 44px;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);border-radius:0 0 36px 36px}
+    nav{justify-content:flex-end;gap:8px;margin-bottom:80px;font-size:.95rem}
+    nav a{padding:6px 14px;border-radius:99px}
+    nav a:hover{background:#ffffff1f;text-decoration:none}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{border:2px solid #fff;transition:transform .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn.ghost{background:transparent;color:#fff;border-color:#ffffff66}
+    pre{box-shadow:14px 14px 0 #2447d8;border-radius:18px}
+    section{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px 32px;align-content:start;padding:64px 0;border-bottom:1px solid var(--line)}
+    section>:not(h2){grid-column:2}
+    section>h2{grid-column:1;grid-row:1/span 2;font-size:1.5rem;line-height:1.3}
+    section:first-child>p:first-of-type{font-size:1.25rem}
+    section:last-child{border:0}
+    .card{border-radius:20px;transition:border-color .2s,transform .2s}
+    .card:hover{border-color:var(--link);transform:translateY(-4px)}
+    .card h3{margin-bottom:6px}
+    li{background:var(--bg);font-size:.9rem}
+    #projects .card:first-child{background:#2447d8;border-color:#2447d8}
+    #projects .card:first-child,#projects .card:first-child p{color:#fff}
+    #projects .card h3{font-size:1.4rem}
+    footer{padding-top:32px}
+    @media(max-width:720px){.hero{grid-template-columns:1fr}nav{justify-content:flex-start;margin-bottom:48px}section{grid-template-columns:minmax(0,1fr);padding:48px 0}section>:not(h2),section>h2{grid-column:1;grid-row:auto}pre{box-shadow:8px 8px 0 #2447d8}}
+    .langs{display:flex;gap:2px;border:1px solid #ffffff55;border-radius:99px;padding:3px}
+    .langs button{font:600 .8rem Onest,system-ui,sans-serif;color:#fff;background:none;border:0;border-radius:99px;padding:4px 12px;cursor:pointer}
+    .langs button[aria-pressed=true]{background:#fff;color:#101a45}
+    button:focus-visible{outline:3px solid #f5b000}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+
+    /* Contact form */
+    #cf {
+        display: grid;
+        gap: 14px;
+        width: 100%;
+    }
+
+    #cf input,
+    #cf textarea {
+        width: 100%;
+        padding: 14px 16px;
+        font: inherit;
+        font-size: 15px;
+        color: var(--text);
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        outline: none;
+        transition: border-color .2s, box-shadow .2s;
+    }
+
+    #cf input::placeholder,
+    #cf textarea::placeholder {
+        color: var(--muted);
+        opacity: .8;
+    }
+
+    #cf input:focus,
+    #cf textarea:focus {
+        border-color: var(--link);
+        box-shadow: 0 0 0 3px rgba(36, 71, 216, .12);
+    }
+
+    #cf textarea {
+        resize: vertical;
+        min-height: 130px;
+    }
+
+    #cf button {
+        width: 100%;
+        padding: 14px;
+        font: 600 1rem Onest, sans-serif;
+        color: #fff;
+        background: #2447d8;
+        border: 0;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background .2s, transform .2s;
+    }
+
+    #cf button:hover {
+        background: #1938b5;
+        transform: translateY(-2px);
+    }
+
+    #cf button:disabled {
+        opacity: .6;
+        cursor: not-allowed;
+    }
+
+    #cf .hp {
+        position: absolute !important;
+        width: 1px !important;
+        height: 1px !important;
+        padding: 0 !important;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0 !important;
+    }
+
+    #st {
+        font-size: .9rem;
+        color: var(--muted);
+    }
+
+    /* Language transition */
+    main, header .hero {
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .lang-changing {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    </style>
+    </head>
+    <body>
+    <header>
+     <div class="wrap">
+      <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><span class="langs"><button data-l="en" aria-pressed="true">EN</button><button data-l="uz" aria-pressed="false">UZ</button><button data-l="ru" aria-pressed="false">RU</button></span></nav>
+      <div class="hero">
+       <div>
+        <h1>Diyorbek Turg'unov</h1>
+        <p>Full-Stack Developer from Tashkent, Uzbekistan</p>
+        <div class="actions"><a class="btn" href="https://github.com/DiyorbekTurgunov" target="_blank" rel="noopener">View my GitHub</a><a class="btn ghost" href="#projects">See projects</a></div>
+       </div>
+    <pre>GET /developer  <b>200 OK</b>
+
+    {
+      "level": <i>"Junior"</i>,
+      "stack": [<i>"Next.js"</i>, <i>"NestJS"</i>],
+      "learning": <b>true</b>,
+      "goal": <i>"Scalable web apps"</i>
+    }</pre>
+      </div>
+     </div>
+    </header>
+    <main class="wrap">
+     <section id="about">
+      <h2>About me</h2>
+      <p>I am a passionate and ambitious developer who enjoys building websites, web applications and interactive interfaces, and solving programming problems. I keep improving by building personal projects and learning new technologies.</p>
+      <p class="muted">I am especially interested in full-stack development, backend architecture, modern frontend and cybersecurity. I believe in continuous learning, clean code, creative thinking and products that solve real problems.</p>
+     </section>
+     <section id="skills">
+      <h2>Technical skills</h2>
+      <div class="grid">
+       <div class="card"><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React.js</li><li>Next.js</li><li>Tailwind CSS</li></ul></div>
+       <div class="card"><h3>Backend</h3><ul><li>Node.js</li><li>NestJS</li><li>REST API</li></ul></div>
+      </div>
+     </section>
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Topdim</h3>
+                    <p>
+                        A marketplace connecting people with local service
+                        providers. In development.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Book Category API</h3>
+                    <p>
+                        Create, read, update and delete book categories,
+                        documented with Swagger.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p>Web Programming course, Najot Ta'lim (completed)</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                <a href="https://github.com/DiyorbekTurgunov"
+                   target="_blank"
+                   rel="noopener">
+                    github.com/DiyorbekTurgunov
+                </a>
+            </p>
+
+            <form id="cf">
+                <input
+                        type="text"
+                        name="name"
+                        placeholder="Your name"
+                        autocomplete="name"
+                        maxlength="60"
+                        required
+                />
+
+                <input
+                        type="email"
+                        name="email"
+                        placeholder="Your email"
+                        autocomplete="email"
+                        maxlength="100"
+                        required
+                />
+
+                <textarea
+                        name="comment"
+                        placeholder="Your message"
+                        rows="5"
+                        maxlength="1000"
+                        required
+                ></textarea>
+
+                <input
+                        name="website"
+                        class="hp"
+                        tabindex="-1"
+                        autocomplete="off"
+                        aria-hidden="true"
+                />
+
+                <button type="submit">Send message</button>
+
+                <p id="st" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+    <footer class="wrap">© 2026 Diyorbek Turg'unov</footer>
+
+    <!-- Snow animation -->
+    <script src="/snow.js"></script>
+
+    <!-- Language and Contact -->
+    <script>
+        const translations = {
+            en: {
+                nav: ['About', 'Skills', 'Projects', 'Contact'],
+                hero: 'Full-Stack Developer from Tashkent, Uzbekistan',
+                buttons: ['View my GitHub', 'See projects'],
+                headings: [
+                    'About me',
+                    'Technical skills',
+                    'Projects',
+                    'Education',
+                    'Contact'
+                ],
+                paragraphs: [
+                    'I am a passionate and ambitious developer who enjoys building websites, web applications and interactive interfaces, and solving programming problems. I keep improving by building personal projects and learning new technologies.',
+                    'I am especially interested in full-stack development, backend architecture, modern frontend and cybersecurity. I believe in continuous learning, clean code, creative thinking and products that solve real problems.',
+                    'A marketplace connecting people with local service providers. In development.',
+                    'Create, read, update and delete book categories, documented with Swagger.',
+                    "Web Programming course, Najot Ta'lim (completed)"
+                ],
+                projectTitle: 'Book Category API',
+            },
+
+            uz: {
+                nav: ['Men haqimda', 'Ko‘nikmalar', 'Loyihalar', 'Aloqa'],
+                hero: 'Toshkentlik Full-Stack dasturchi, O‘zbekiston',
+                buttons: ['GitHub sahifam', 'Loyihalarni ko‘rish'],
+                headings: [
+                    'Men haqimda',
+                    'Texnik ko‘nikmalar',
+                    'Loyihalar',
+                    'Ta’lim',
+                    'Aloqa'
+                ],
+                paragraphs: [
+                    'Men veb-saytlar, veb-ilovalar va interaktiv interfeyslar yaratishni hamda dasturlash masalalarini yechishni yaxshi ko‘radigan, intiluvchan dasturchiman. Shaxsiy loyihalar qilib va yangi texnologiyalarni o‘rganib, ko‘nikmalarimni doim oshiraman.',
+                    'Ayniqsa Full-Stack dasturlash, backend arxitekturasi, zamonaviy frontend va kiberxavfsizlikka qiziqaman. Uzluksiz o‘rganish, toza kod va ijodiy fikrlashga ishonaman.',
+                    'Odamlarni mahalliy xizmat ko‘rsatuvchilar bilan bog‘laydigan platforma. Ishlab chiqilmoqda.',
+                    'Kitob kategoriyalarini yaratish, o‘qish, yangilash va o‘chirish. Swagger bilan hujjatlashtirilgan.',
+                    'Najot Ta’lim, veb-dasturlash kursi (tugatilgan)'
+                ],
+                projectTitle: 'Kitob kategoriyalari API',
+            },
+
+            ru: {
+                nav: ['Обо мне', 'Навыки', 'Проекты', 'Контакты'],
+                hero: 'Full-Stack разработчик из Ташкента, Узбекистан',
+                buttons: ['Мой GitHub', 'Смотреть проекты'],
+                headings: [
+                    'Обо мне',
+                    'Технические навыки',
+                    'Проекты',
+                    'Образование',
+                    'Контакты'
+                ],
+                paragraphs: [
+                    'Я увлечённый и целеустремлённый разработчик: создаю сайты, веб-приложения и интерактивные интерфейсы, люблю решать задачи по программированию. Постоянно развиваю навыки, создавая проекты и изучая новые технологии.',
+                    'Особенно интересуюсь Full-Stack разработкой, архитектурой бэкенда, современным фронтендом и кибербезопасностью.',
+                    'Платформа, которая связывает людей с местными исполнителями услуг. В разработке.',
+                    'Создание, чтение, изменение и удаление категорий книг. Документировано в Swagger.',
+                    'Najot Ta’lim, курс веб-программирования (окончен)'
+                ],
+                projectTitle: 'API категорий книг',
+            },
+        };
+
+        const F = {
+            en: [
+                'Your name',
+                'Your email',
+                'Your message',
+                'Send message',
+                'Sending...',
+                'Message sent. Thank you!',
+                'Could not send. Please try again later.',
+                'Please fill out this field.',
+                'Please enter a valid email address.'
+            ],
+            uz: [
+                'Ismingiz',
+                'Email manzilingiz',
+                'Xabaringiz',
+                'Yuborish',
+                'Yuborilmoqda...',
+                'Xabaringiz yuborildi. Rahmat!',
+                'Yuborilmadi. Birozdan keyin qayta urinib ko‘ring.',
+                'Iltimos, bu maydonni to‘ldiring.',
+                'Iltimos, to‘g‘ri email manzilini kiriting.'
+            ],
+            ru: [
+                'Ваше имя',
+                'Ваш email',
+                'Ваше сообщение',
+                'Отправить',
+                'Отправка...',
+                'Сообщение отправлено. Спасибо!',
+                'Не удалось отправить. Попробуйте позже.',
+                'Пожалуйста, заполните это поле.',
+                'Пожалуйста, введите корректный email.'
+            ]
+        };
+
+        const form = document.getElementById('cf');
+        const btn = form.querySelector('button');
+        const status = document.getElementById('st');
+
+        function setLang(lang) {
+            const t = translations[lang];
+
+            if (!t) return;
+
+            if (window.setWeatherLanguage) {
+                window.setWeatherLanguage(lang);
+            }
+
+            const content = document.querySelector('main');
+            const hero = document.querySelector('.hero');
+
+            content.classList.add('lang-changing');
+            hero.classList.add('lang-changing');
+
+            setTimeout(() => {
+                document.querySelectorAll('nav a').forEach((el, i) => {
+                    el.textContent = t.nav[i];
+                });
+
+                document.querySelector('header .hero p').textContent = t.hero;
+
+                // Ob-havo label'larini tarjima qilish
+                document.querySelectorAll('[data-weather]').forEach(el => {
+                    const weatherType = el.dataset.weather;
+
+                    if (t[weatherType]) {
+                        el.textContent = t[weatherType];
+                    }
+                });
+
+                document.querySelectorAll('.actions .btn').forEach((el, i) => {
+                    el.textContent = t.buttons[i];
+                });
+
+                document.querySelectorAll('main section h2').forEach((el, i) => {
+                    el.textContent = t.headings[i];
+                });
+
+                const paragraphs = [
+                    ...document.querySelectorAll(
+                        '#about p, #projects .card p, #education > p'
+                    )
+                ];
+
+                paragraphs.forEach((el, i) => {
+                    el.textContent = t.paragraphs[i];
+                });
+
+                const projectTitle = document.querySelector(
+                    '#projects .card:last-child h3'
+                );
+
+                if (projectTitle) {
+                    projectTitle.textContent = t.projectTitle;
+                }
+
+                document.documentElement.lang = lang;
+
+                document.querySelectorAll('[data-l]').forEach(el => {
+                    el.setAttribute(
+                        'aria-pressed',
+                        el.dataset.l === lang
+                    );
+                });
+
+                try {
+                    localStorage.setItem('lang', lang);
+                } catch (error) {}
+
+                paintContact();
+
+                content.classList.remove('lang-changing');
+                hero.classList.remove('lang-changing');
+                function paintContact() {
+                    const t = F[document.documentElement.lang] || F.en;
+
+                    form.elements.name.placeholder = t[0];
+                    form.elements.email.placeholder = t[1];
+                    form.elements.comment.placeholder = t[2];
+
+                    form.elements.name.setAttribute('aria-label', t[0]);
+                    form.elements.email.setAttribute('aria-label', t[1]);
+                    form.elements.comment.setAttribute('aria-label', t[2]);
+
+                    if (!btn.disabled) {
+                        btn.textContent = t[3];
+                    }
+
+                    form.querySelectorAll('[required]').forEach(input => {
+                        input.oninvalid = () => {
+                            if (input.validity.valueMissing) {
+                                input.setCustomValidity(t[7]);
+                            } else if (input.validity.typeMismatch) {
+                                input.setCustomValidity(t[8]);
+                            }
+                        };
+
+                        input.oninput = () => {
+                            input.setCustomValidity('');
+                        };
+                    });
+                }
+
+            }, 300);
+        }
+
+        function paintContact() {
+            const t = F[document.documentElement.lang] || F.en;
+
+            form.elements.name.placeholder = t[0];
+            form.elements.email.placeholder = t[1];
+            form.elements.comment.placeholder = t[2];
+
+            form.elements.name.setAttribute('aria-label', t[0]);
+            form.elements.email.setAttribute('aria-label', t[1]);
+            form.elements.comment.setAttribute('aria-label', t[2]);
+
+            if (!btn.disabled) {
+                btn.textContent = t[3];
+            }
+        }
+
+        document.querySelectorAll('[data-l]').forEach(el => {
+            el.addEventListener('click', () => {
+                setLang(el.dataset.l);
+            });
+        });
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            const t = F[document.documentElement.lang] || F.en;
+
+            btn.disabled = true;
+            btn.textContent = t[4];
+            status.textContent = '';
+
+            try {
+                const response = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(
+                        Object.fromEntries(new FormData(form))
+                    )
+                });
+
+                const result = await response.json();
+
+                if (!response.ok || !result.ok) {
+                    throw new Error(result.error || 'Sending failed');
+                }
+
+                form.reset();
+                status.textContent = t[5];
+
+            } catch (error) {
+                console.error('Contact error:', error);
+                status.textContent = t[6];
+
+            } finally {
+                btn.disabled = false;
+                btn.textContent = t[3];
+            }
+        });
+
+        paintContact();
+
+        let savedLang = 'en';
+
+        try {
+            savedLang = localStorage.getItem('lang') || 'en';
+        } catch (error) {}
+
+        setLang(savedLang);
+    </script>
+    </body>
+    </html>
